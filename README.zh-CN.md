@@ -4,7 +4,7 @@
 
 [![Preview checks](https://github.com/huisezhiyin/chaos-harness/actions/workflows/preview.yml/badge.svg?branch=main)](https://github.com/huisezhiyin/chaos-harness/actions/workflows/preview.yml)
 [![Alpha release](https://img.shields.io/badge/release-v0.1.0--alpha-blue)](https://github.com/huisezhiyin/chaos-harness/releases/tag/v0.1.0-alpha)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.md) | 简体中文
 
@@ -85,4 +85,6 @@ node bin/chaos-preview.mjs --env-file ~/.config/chaos-preview.env --root /path/t
 
 ## 许可证
 
-代码使用 [MIT License](LICENSE)。OpenCode、模型服务和第三方依赖分别遵循其自身许可证和条款。
+代码使用 [MITNC-1.0](LICENSE)。OpenCode、模型服务和第三方依赖分别遵循其自身许可证和条款。
+
+[`8bc43e3`](https://github.com/huisezhiyin/chaos-harness/blob/8bc43e3642a3c51ff81d82ff967e29a5a2a6d99a/LICENSE) 及此前已按 MIT 发布的版本保留原授权。

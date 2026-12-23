@@ -1,6 +1,6 @@
 # 第三方来源
 
-Chaos Harness 自身代码采用根目录 MIT License。依赖通过锁文件安装，OpenCode 由用户单独安装；本候选不打包这些第三方二进制。依赖的完整版权和许可保留在安装包中，不由本项目 MIT License 替代。
+Chaos Harness 自身代码采用 [MITNC-1.0](LICENSE)。依赖通过锁文件安装，OpenCode 由用户单独安装。项目不打包这些第三方二进制文件，相关版权和许可保留在各自安装包中。
 
 ## 直接开发依赖
 
@@ -57,4 +57,4 @@ Chaos Harness 自身代码采用根目录 MIT License。依赖通过锁文件安
 
 `.gitignore` 引用了 github/gitignore 模板，补充 [CC0-1.0 原文](third_party/licenses/github--gitignore.txt)。原模板提交未知；本次读取上游版本为 `356fd7baab4c05e092194a41f64dbd5afc8817e4`。模板文件未修改。
 
-OpenCode、pi、Codex 等作为接口或设计参考，Aider/Polyglot、Pino 与容器工具作为历史评测环境来源；本源码副本不打包它们的完整源码、数据集或安装包。已保留许可适用于对应上游内容，不由本项目 MIT 替代。
+OpenCode、pi、Codex 等作为接口或设计参考，Aider/Polyglot、Pino 与容器工具作为历史评测环境来源；本源码副本不打包它们的完整源码、数据集或安装包。各项上游许可继续适用于对应内容。

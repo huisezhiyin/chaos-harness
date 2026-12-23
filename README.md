@@ -4,7 +4,7 @@
 
 [![Preview checks](https://github.com/huisezhiyin/chaos-harness/actions/workflows/preview.yml/badge.svg?branch=main)](https://github.com/huisezhiyin/chaos-harness/actions/workflows/preview.yml)
 [![Alpha release](https://img.shields.io/badge/release-v0.1.0--alpha-blue)](https://github.com/huisezhiyin/chaos-harness/releases/tag/v0.1.0-alpha)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 English | [简体中文](README.zh-CN.md)
 
@@ -94,4 +94,6 @@ Try a small task and [report your experience](https://github.com/huisezhiyin/cha
 
 ## License
 
-[MIT](LICENSE). OpenCode, model providers, and third-party dependencies retain their own licenses and terms.
+[MITNC-1.0](LICENSE). OpenCode, model providers, and third-party dependencies retain their own licenses and terms.
+
+Earlier versions through [`8bc43e3`](https://github.com/huisezhiyin/chaos-harness/blob/8bc43e3642a3c51ff81d82ff967e29a5a2a6d99a/LICENSE) retain their MIT terms.
